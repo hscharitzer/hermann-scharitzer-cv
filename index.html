@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hermann Scharitzer | Senior Frontend & Full-Stack Engineer</title>
+    <meta name="description" content="Professioneller Lebenslauf von Hermann Scharitzer - Senior Frontend & Full-Stack Developer aus Wien, spezialisiert auf React, .NET C# und UI/UX.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    <!-- Floating Action Bar -->
+    <div class="control-panel no-print" id="controlPanel">
+        <button id="themeToggle" class="btn-control" aria-label="Farbschema wechseln">
+            <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="M4.93 4.93l1.41 1.41"></path><path d="M17.66 17.66l1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="M6.34 17.66l-1.41 1.41"></path><path d="M19.07 4.93l-1.41 1.41"></path></svg>
+            <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path></svg>
+            <span class="btn-text">Design</span>
+        </button>
+        <div class="divider"></div>
+        <button id="printBtn" class="btn-control btn-primary" aria-label="Als PDF drucken">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"></path><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+            <span class="btn-text">PDF Speichern</span>
+        </button>
+    </div>
+
+    <div class="cv-container">
+        <!-- HEADER -->
+        <header class="cv-header">
+            <div class="header-main">
+                <div class="header-title-group">
+                    <h1 class="name">Hermann Scharitzer</h1>
+                    <p class="title-tag">Erfahrener Frontend &amp; Full-Stack Entwickler</p>
+                </div>
+                <div class="contact-grid">
+                    <a href="mailto:h.scharitzer@gmail.com" class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                        <span>h.scharitzer@gmail.com</span>
+                    </a>
+                    <a href="tel:+436604908482" class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                        <span>+43 (0) 660 490 84 82</span>
+                    </a>
+                    <div class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                        <span>1140 Wien, Kienmayergasse 36/33</span>
+                    </div>
+                    <div class="contact-item">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path><path d="M2 12h20"></path></svg>
+                        <span>Wien, Österreich</span>
+                    </div>
+                </div>
+            </div>
+            <div class="header-summary">
+                <p>Ehemaliger Frontend-Entwickler und AI-Native mit über 20 Jahren IT-Erfahrung, jetzt fokussiert auf künstliche Intelligenz.<br>Begleiten Sie mich!</p>
+            </div>
+        </header>
+
+        <!-- MAIN SECTION (Asymmetric Grid) -->
+        <main class="cv-main-grid">
+            
+            <!-- LEFT COLUMN (Sidebar Wrapper) -->
+            <div class="cv-sidebar-wrapper">
+                
+                <!-- Skills Column (Leftmost on 3-Column wide screens, Top on laptop/mobile) -->
+                <aside class="cv-sidebar-skills">
+                    <!-- Kompetenzen & Tech-Stack -->
+                    <div class="sidebar-widget">
+                        <h2 class="widget-title">Kernkompetenzen</h2>
+                        
+                        <div class="skill-category ai-highlight">
+                            <h3>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="sparkle-icon" style="color: var(--accent-color); margin-right: 4px; display: inline-block; vertical-align: middle;"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+                                Tech &amp; Tools
+                            </h3>
+                            <div class="skill-tags">
+                                <span>Prompt Engineering</span>
+                                <span>Agents &amp; Orchestration</span>
+                                <span>AI Agents</span>
+                                <span>AI-assisted Coding</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>Web &amp; JavaScript</h3>
+                            <div class="skill-tags">
+                                <span>React / Redux</span>
+                                <span>HTML5 / CSS3 / SCSS</span>
+                                <span>JavaScript / ES2016+</span>
+                                <span>GraphQL / REST</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>.NET &amp; C#</h3>
+                            <div class="skill-tags">
+                                <span>C# (.NET Core/.NET)</span>
+                                <span>Xamarin (Mobile Apps)</span>
+                                <span>WPF / Silverlight / XAML</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>PHP &amp; CMS Development</h3>
+                            <div class="skill-tags">
+                                <span>WordPress</span>
+                                <span>TYPO3 / PHP</span>
+                                <span>Strapi</span>
+                            </div>
+                        </div>
+
+                        <div class="skill-category">
+                            <h3>Design &amp; Konzeption</h3>
+                            <div class="skill-tags">
+                                <span>Sketch / Figma</span>
+                                <span>Photoshop / UI Entwürfe</span>
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+
+                <!-- Info Column (Middle on 3-Column wide screens, Bottom on laptop/mobile) -->
+                <aside class="cv-sidebar-info">
+                    <!-- Persönliche Daten -->
+                    <div class="sidebar-widget">
+                        <h2 class="widget-title">Persönliche Daten</h2>
+                        <ul class="info-list">
+                            <li>
+                                <span class="info-label">Geburtsdatum</span>
+                                <span class="info-value">05.10.1982</span>
+                            </li>
+                            <li>
+                                <span class="info-label">Staatsbürgerschaft</span>
+                                <span class="info-value">Österreich</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Sprachen -->
+                    <div class="sidebar-widget">
+                        <h2 class="widget-title">Sprachen</h2>
+                        <div class="language-item">
+                            <span class="language-name">Deutsch</span>
+                            <span class="language-level">Muttersprache</span>
+                        </div>
+                        <div class="language-item">
+                            <span class="language-name">Englisch</span>
+                            <span class="language-level">Sehr gut in Wort &amp; Schrift</span>
+                        </div>
+                    </div>
+
+                    <!-- Ausbildung -->
+                    <div class="sidebar-widget">
+                        <h2 class="widget-title">Ausbildung</h2>
+                        <div class="education-item">
+                            <span class="edu-date">1997 - 2002</span>
+                            <h4 class="edu-title">HTBLVA Spengergasse</h4>
+                            <p class="edu-desc">Abteilung für EDV und Organisation. Erfolgreicher Abschluss mit Reifeprüfung (Matura) in Mindestzeit.</p>
+                        </div>
+                        <div class="education-item">
+                            <span class="edu-date">1993 - 1997</span>
+                            <h4 class="edu-title">Bundesgymnasium Henriettenplatz</h4>
+                            <p class="edu-desc">Unterstufe / Allgemeinbildende höhere Schule in Wien.</p>
+                        </div>
+                    </div>
+
+                    <!-- Zertifikate -->
+                    <div class="sidebar-widget">
+                        <h2 class="widget-title">Zertifizierungen</h2>
+                        <div class="cert-item">
+                            <span class="cert-date">2009</span>
+                            <h4 class="cert-title">MCTS</h4>
+                            <p class="cert-desc">Microsoft Certified Technology Specialist: Windows SharePoint Services 3.0 – Configuration</p>
+                        </div>
+                    </div>
+                </aside>
+                
+            </div>
+
+            <!-- RIGHT COLUMN (Experience Timeline) -->
+            <section class="cv-content">
+                <h2 class="section-title">Berufliche Tätigkeiten &amp; Referenzen</h2>
+                <div class="timeline">
+                    
+                    <!-- Neustart 2026 -->
+                    <article class="timeline-item highlight-item">
+                        <div class="timeline-marker highlighted-marker"></div>
+                        <div class="timeline-header">
+                            <span class="date-badge active-badge">Seit 2026</span>
+                            <h3 class="job-title highlighted-title">Software Engineer – Agentic AI &amp; Web Development</h3>
+                            <div class="company-group">
+                                <span class="company-name text-highlight">Fokus auf AI Agents, LLM Orchestration &amp; RAG</span>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                             <ul class="task-list">
+                                <li>Rückkehr ins aktive Web-Engineering nach einer gesundheitlichen Auszeit, gestützt auf über 20 Jahre Praxiserfahrung.</li>
+                                <li>Konzeption und Integration von LLM-basierten Workflows, autonomen Agentensystemen und aktiven AI-Agents.</li>
+                                <li>Entwicklung und Optimierung von Webanwendungen.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>Agentic AI</span>
+                                <span>LLM Orchestration</span>
+                                <span>RAG / Vector DBs</span>
+                                <span>React</span>
+                                <span>TypeScript</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Regeneration 2025 -->
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-header">
+                            <span class="date-badge">2025</span>
+                            <h3 class="job-title">Gesundheitliche Rehabilitation &amp; Weiterbildung</h3>
+                            <div class="company-group">
+                                <span class="company-name">Auszeit zur Wiederherstellung der Gesundheit und fachlichen Weiterbildung</span>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="task-list">
+                                <li>Rehabilitation und Wiederherstellung der Leistungsfähigkeit.</li>
+                                <li>Selbststudium und praktische Erprobung im Bereich Large Language Models (LLMs) und Agentic AI.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Role BEKO -->
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-header">
+                            <span class="date-badge">2021 - 2024</span>
+                            <h3 class="job-title">Software Developer</h3>
+                            <div class="company-group">
+                                <span class="company-name">BEKO Engineering &amp; Informatik</span>
+                                <span class="divider">|</span>
+                                <a href="https://www.beko.at" class="company-link" target="_blank" rel="noopener">www.beko.at</a>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="task-list">
+                                <li><strong>2021–2022:</strong> Wartung und Qualitätssicherung barrierefreier Online-Formularsysteme für den öffentlichen Sektor in Österreich.</li>
+                                <li><strong>2023–2024:</strong> Frontend-Entwicklung und Migration von AngularJS-Portallösungen unter Einbindung von Strapi. Beendigung der Tätigkeit für eine anschließende gesundheitliche Auszeit.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>JavaScript</span>
+                                <span>AngularJS</span>
+                                <span>Strapi</span>
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>XML / Formular-Engines</span>
+                                <span>Barrierefreiheit</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Regeneration 2020 -->
+                    <article class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-header">
+                            <span class="date-badge">2020</span>
+                            <h3 class="job-title">Gesundheitliche Auszeit</h3>
+                            <div class="company-group">
+                                <span class="company-name">Regeneration und Reorientierung</span>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="task-list">
+                                <li>Gesundheitliche Regeneration zur Wiederherstellung der Leistungsfähigkeit.</li>
+                                <li>Fachliche Reorientierung für den stabilen Wiedereinstieg in die Berufswelt.</li>
+                            </ul>
+                        </div>
+                    </article>
+
+                    <!-- Page-Break indicator for print, keeps history structured -->
+                    <div class="print-page-break"></div>
+
+                    <!-- Role 1 -->
+                    <article class="timeline-item compressed-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-header">
+                            <span class="date-badge">05.2019 - 02.2020</span>
+                            <h3 class="job-title">Web Frontend Developer</h3>
+                            <div class="company-group">
+                                <span class="company-name">OnlinePunks</span>
+                                <span class="divider">|</span>
+                                <a href="https://www.infludata.com" class="company-link" target="_blank" rel="noopener">www.infludata.com</a>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="task-list">
+                                <li>Umsetzung, Wartung und Erweiterung des gesamten Frontends einer hochentwickelten Influencer-Suchmaschine (Infludata).</li>
+                                <li>Kontinuierliche Entwicklung und Optimierung des Plattform-UIs für verbesserte UX und Performance.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>React</span>
+                                <span>Redux</span>
+                                <span>GraphQL</span>
+                                <span>JavaScript (ES2016)</span>
+                                <span>HTML5</span>
+                                <span>SCSS</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Role 2 -->
+                    <article class="timeline-item compressed-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-header">
+                            <span class="date-badge">11.2018 - 03.2020</span>
+                            <h3 class="job-title">Web Application Developer</h3>
+                            <div class="company-group">
+                                <span class="company-name">Dukes of Data (Kunde)</span>
+                                <span class="divider">|</span>
+                                <a href="https://www.getimba.ai" class="company-link" target="_blank" rel="noopener">www.getimba.ai</a>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="task-list">
+                                <li>Design und Frontend-Entwicklung einer innovativen E-Sports-Plattform (GetImba).</li>
+                                <li>Grafische Konzeption, Layout-Entwürfe und Umsetzung des gesamten Plattform-UIs.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>React</span>
+                                <span>Redux</span>
+                                <span>GraphQL</span>
+                                <span>JS/ES2016</span>
+                                <span>HTML5</span>
+                                <span>SCSS</span>
+                                <span>gulp</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Role 3 -->
+                    <article class="timeline-item compressed-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-header">
+                            <span class="date-badge">01.2016 - 02.2018</span>
+                            <h3 class="job-title">Web- und Application Developer</h3>
+                            <div class="company-group">
+                                <span class="company-name">Wien Holding Interactive</span>
+                                <span class="divider">|</span>
+                                <a href="https://www.wh-i.at" class="company-link" target="_blank" rel="noopener">www.wh-i.at</a>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="task-list">
+                                <li>Planung, Entwurf, Prototyping und Umsetzung von preisgekrönten Website-Designs (z. B. <a href="https://www.wiensued.at" target="_blank" rel="noopener">wiensued.at</a>, <a href="https://www.fjum-wien.at" target="_blank" rel="noopener">fjum-wien.at</a>, <a href="https://www.wku.at" target="_blank" rel="noopener">wku.at</a>, <a href="https://www.horizont.at" target="_blank" rel="noopener">horizont.at</a>).</li>
+                                <li>Wartung, Feature-Entwicklung und Erweiterung der offiziellen mobilen App „Wien.at Live“.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>React</span>
+                                <span>Redux</span>
+                                <span>C#</span>
+                                <span>Xamarin</span>
+                                <span>PHP</span>
+                                <span>WordPress</span>
+                                <span>TYPO3</span>
+                                <span>HTML5 / SCSS</span>
+                                <span>Webpack</span>
+                                <span>Gulp</span>
+                            </div>
+                        </div>
+                    </article>
+
+
+
+                    <!-- Role 4 -->
+                    <article class="timeline-item compressed-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-header">
+                            <span class="date-badge">08.2011 - 06.2015</span>
+                            <h3 class="job-title">Web Entwickler</h3>
+                            <div class="company-group">
+                                <span class="company-name">Plan2Net Consulting</span>
+                                <span class="divider">|</span>
+                                <a href="https://www.plan2.net" class="company-link" target="_blank" rel="noopener">www.plan2.net</a>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="task-list">
+                                <li>Konzeption, Entwicklung und Wartung diverser mittelständischer und Enterprise-Websites.</li>
+                                <li>Integration von CRM-Systemen und semantischen Suchmaschinen.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>TYPO3</span>
+                                <span>PHP</span>
+                                <span>SugarCRM</span>
+                                <span>Bootstrap</span>
+                                <span>Foundation</span>
+                                <span>jQuery</span>
+                                <span>WebGL</span>
+                                <span>Apache Solr</span>
+                                <span>HTML5 / SCSS</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Role 5 -->
+                    <article class="timeline-item compressed-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-header">
+                            <span class="date-badge">01.2010 - 04.2011</span>
+                            <h3 class="job-title">C# Entwickler</h3>
+                            <div class="company-group">
+                                <span class="company-name">Update Software AG</span>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="task-list">
+                                <li>Entwicklung einer hoch-interaktiven Interest-Tracking-Software für interaktive Verkaufspräsentationen.</li>
+                                <li>Entwicklung einer performanten Microsoft BizTalk Reverse Proxy-Lösung.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>C#</span>
+                                <span>Silverlight</span>
+                                <span>WPF</span>
+                                <span>BizTalk 2010</span>
+                                <span>XAML</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Role 6 -->
+                    <article class="timeline-item compressed-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-header">
+                            <span class="date-badge">01.2009 - 09.2009</span>
+                            <h3 class="job-title">C# / Web Entwickler</h3>
+                            <div class="company-group">
+                                <span class="company-name">GoMobile IT GmbH</span>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="task-list">
+                                <li>Einbindung von BizTalk-Prozessen in das Intranet- und Internetportal des Endkunden.</li>
+                                <li>Anbindung von Content-Management-Systemen an ein zentrales Archivierungssystem im öffentlich-rechtlichen Rundfunk.</li>
+                                <li>Automatisierung von Logistik-Workflows und Migration komplexer Legacy-Datenbanken von MS Access auf SQL Server.</li>
+                                <li>Entwicklung einer embedded Applikation für iLead.</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>C#</span>
+                                <span>ASP.NET</span>
+                                <span>BizTalk 2006</span>
+                                <span>SharePoint Server 2007</span>
+                                <span>SQL Server 2005</span>
+                                <span>WCF</span>
+                                <span>WPF</span>
+                                <span>DotNetNuke</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Role 7 -->
+                    <article class="timeline-item compressed-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-header">
+                            <span class="date-badge">2000 - 2001, 2002 - 2006</span>
+                            <h3 class="job-title">Business IT Integrator</h3>
+                            <div class="company-group">
+                                <span class="company-name">Computer Equipment Sale Ges.m.b.H.</span>
+                            </div>
+                        </div>
+                        <div class="timeline-body">
+                            <ul class="task-list">
+                                <li>Automatisierung geschäftskritischer Logistik-Workflows zur Effizienzsteigerung.</li>
+                                <li>Erfolgreiche Datenmigrationen und Architektur-Upgrades (Excel auf MS Access, MS Access auf SQL Server).</li>
+                            </ul>
+                            <div class="tech-tags">
+                                <span>C#</span>
+                                <span>ASP.NET</span>
+                                <span>SQL Server</span>
+                                <span>PHP</span>
+                                <span>Python</span>
+                                <span>MS Access</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+        </main>
+        
+        <!-- FOOTER -->
+        <footer class="cv-footer no-print">
+            <p>Hermann Scharitzer &copy; 2026 | Entworfen mit modernem HTML5, CSS3 Grid &amp; Glassmorphismus.</p>
+        </footer>
+    </div>
+
+    <!-- JS Script -->
+    <script src="script.js"></script>
+</body>
+</html>
