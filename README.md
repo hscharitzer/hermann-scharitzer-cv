@@ -46,3 +46,10 @@ Für ein optimales Druckergebnis im Browser-Druckdialog:
 ## 🛠️ Entwicklung & Anpassungen
 
 Die globalen Layout-Konstanten wie Farbpaletten, Übergänge und Eckenabrundungen sind als CSS-Variablen in der `:root`-Sektion von `style.css` definiert und lassen sich dort zentral anpassen.
+
+---
+
+## 🚀 Deployment (Offen)
+
+- **`deploy!`**: Dieser Befehl ist als Platzhalter für zukünftige Deployments auf den Host definiert. Die konkrete Umsetzung und Konfiguration dieses Tasks bleibt vorerst offen und wird implementiert, sobald das Zielsystem feststeht.
+
