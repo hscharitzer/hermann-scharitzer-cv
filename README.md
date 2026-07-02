@@ -53,4 +53,5 @@ Die globalen Layout-Konstanten wie Farbpaletten, Übergänge und Eckenabrundunge
 ## 🚀 Deployment (Offen)
 
 - **`deploy!`**: Dieser Befehl ist als Platzhalter für zukünftige Deployments auf den Host definiert. Die konkrete Umsetzung und Konfiguration dieses Tasks bleibt vorerst offen und wird implementiert, sobald das Zielsystem feststeht.
+- **GitHub Pages**: Alternativ kann die Seite direkt über die Repository-Einstellungen auf GitHub Pages gehostet werden, um automatische Deployments bei jedem Push zu ermöglichen.
 
