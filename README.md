@@ -20,6 +20,7 @@ Ein moderner, interaktiver und druckoptimierter Lebenslauf (CV) von Hermann Scha
 - **`style.css`**: Design-System (HSL-Farben, Glassmorphismus, responsive Grid-Konfigurationen und `@media print`-Regeln).
 - **`script.js`**: Design-Umschaltung (Light/Dark-Toggle) und Print-Hooks.
 - **`background.svg`**: Animierte Vektorgrafik für den fließenden Hintergrund.
+- **`favicon.png`**: Benutzerdefiniertes Browser-Tab-Icon (erhöhter Kontrast und vergrößertes "HS" Monogramm).
 - **`.gitignore`**: Ignoriert temporäre Dateien und IDE-Konfigurationen.
 
 ---
